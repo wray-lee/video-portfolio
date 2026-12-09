@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wraylee — video editing samples</title>
+<meta name="description" content="Short-form and long-form video editing samples: vertical clips with word-timed captions, talk and interview cuts, tutorial tightening, and a music-cut montage.">
+<style>
+  :root { --bg:#0f1216; --card:#171b21; --ink:#e9edf2; --mute:#9aa4b1; --accent:#ffb43a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header, main, footer { max-width:1100px; margin:0 auto; padding:0 20px; }
+  header { padding-top:48px; padding-bottom:8px; }
+  h1 { margin:0 0 6px; font-size:clamp(1.7rem, 4vw, 2.4rem); letter-spacing:-.01em; }
+  h1 span { color:var(--accent); }
+  .lede { color:var(--mute); max-width:62ch; margin:0; }
+  .lede.ja { margin-top:6px; font-size:.95rem; }
+  main { display:grid; gap:22px; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); padding-top:28px; padding-bottom:40px; }
+  article { background:var(--card); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  video { width:100%; display:block; background:#000; aspect-ratio:16/9; }
+  article.v video { aspect-ratio:9/16; max-height:560px; object-fit:contain; }
+  .body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  h2 { font-size:1.05rem; margin:0; }
+  .tag { display:inline-block; font-size:.75rem; color:#111; background:var(--accent); border-radius:999px; padding:1px 8px; margin-right:6px; font-weight:600; }
+  ul { margin:0; padding-left:18px; color:var(--ink); font-size:.92rem; }
+  .src { margin-top:auto; font-size:.8rem; color:var(--mute); }
+  .src a { color:var(--mute); }
+  footer { color:var(--mute); font-size:.85rem; padding-bottom:48px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Video editing samples — <span>wraylee</span></h1>
+  <p class="lede">Finished MP4 delivery: cuts with dead air and filler removed, word-timed captions, titles and lower-thirds, and loudness at −14 LUFS for YouTube and social platforms. Each sample was cut from openly licensed footage; sources are credited on each card.</p>
+  <p class="lede ja">動画編集サンプル集です。カット、字幕（単語ハイライト）、タイトル・テロップ、音量調整（−14 LUFS）まで行い、完成MP4で納品します。</p>
+</header>
+<main>
+  <article class="v">
+    <video controls preload="none" playsinline poster="v/sampleA_vertical.jpg" src="v/sampleA_vertical.mp4"></video>
+    <div class="body">
+      <h2><span class="tag">9:16</span>Podcast clip for Shorts / Reels</h2>
+      <ul><li>A 35 s clip picked from a long interview</li><li>Hook title, speaker punch-ins and karaoke captions</li><li>Vertical reframe with a blurred background</li></ul>
+      <p class="src">Source: <a href="https://commons.wikimedia.org/wiki/File:Interview_with_Actor_Richie_Eng.webm">Interview with Actor Richie Eng</a> — Lyricaleggroll, CC BY 4.0</p>
+    </div>
+  </article>
+  <article class="v">
+    <video controls preload="none" playsinline poster="v/sampleC_explainer_vertical.jpg" src="v/sampleC_explainer_vertical.mp4"></video>
+    <div class="body">
+      <h2><span class="tag">9:16</span>Explainer short</h2>
+      <ul><li>One answer from a scientist interview, cut to 52 s</li><li>Hook title, eased punch-in zooms and word-timed captions</li><li>End card with attribution</li></ul>
+      <p class="src">Source: <a href="https://commons.wikimedia.org/wiki/File:NASA_Interview_Opportunity-_Celebrate_our_Dynamic_Planet_with_a_NASA_Expert_this_Earth_Day_(SVS14327_-_Lesley_Ott_2023EarthDay_Interview).webm">NASA SVS — Lesley Ott Earth Day interview</a>, public domain</p>
+    </div>
+  </article>
+  <article>
+    <video controls preload="none" playsinline poster="v/sampleB_talk_cut.jpg" src="v/sampleB_talk_cut.mp4"></video>
+    <div class="body">
+      <h2><span class="tag">16:9</span>Conference talk highlight cut</h2>
+      <ul><li>A keynote cut into three key moments in payoff order (3:25)</li><li>Chapter titles, and captions kept clear of the venue logos</li><li>Silences trimmed and loudness normalised</li></ul>
+      <p class="src">Source: <a href="https://commons.wikimedia.org/wiki/File:Keynote_-_Jeff_Dean.webm">Keynote — Jeff Dean</a> (The Web Conference 2018), CC BY 3.0</p>
+    </div>
+  </article>
+  <article>
+    <video controls preload="none" playsinline poster="v/sampleD_interview_lowerthirds.jpg" src="v/sampleD_interview_lowerthirds.mp4"></video>
+    <div class="body">
+      <h2><span class="tag">16:9</span>Interview with lower-thirds</h2>
+      <ul><li>A two-speaker Q&amp;A cut to under 2 minutes</li><li>Name lower-thirds, plus host and guest captions in different colours</li><li>Punch-ins to vary a single locked-off shot</li></ul>
+      <p class="src">Source: <a href="https://commons.wikimedia.org/wiki/File:Interview_with_a_Teacher_-_Glen_Caruso.webm">Interview with a Teacher — Glen Caruso</a>, CC0</p>
+    </div>
+  </article>
+  <article>
+    <video controls preload="none" playsinline poster="v/sampleE_tutorial_tighten.jpg" src="v/sampleE_tutorial_tighten.mp4"></video>
+    <div class="body">
+      <h2><span class="tag">16:9</span>Software tutorial, tightened</h2>
+      <ul><li>A 3:31 screencast tightened to 1:38</li><li>Zoom-ins on the UI being explained, numbered step labels</li><li>Captions move aside so they don't cover the panel being discussed</li></ul>
+      <p class="src">Source: <a href="https://commons.wikimedia.org/wiki/File:Bevel_Tool_-_Blender_2.80_Fundamentals.webm">Bevel Tool — Blender 2.80 Fundamentals</a> — Blender, CC BY 3.0</p>
+    </div>
+  </article>
+  <article>
+    <video controls preload="none" playsinline poster="v/sampleF_broll_montage.jpg" src="v/sampleF_broll_montage.mp4"></video>
+    <div class="body">
+      <h2><span class="tag">16:9</span>B-roll montage cut to music</h2>
+      <ul><li>Ten timelapse shots cut on the beat</li><li>Letterboxed source reframed, with title and sources card</li><li>Music faded and loudness-matched</li></ul>
+      <p class="src">Sources: jendall (CC BY 3.0), John Fowler (CC BY 2.0), BLM Oregon &amp; Washington and BLM California (public domain), Joshua Tree timelapse (public domain); music: “Parisian” by Kevin MacLeod (CC BY 3.0). Full list on the end card.</p>
+    </div>
+  </article>
+</main>
+<footer>
+  <p>Contact through the platform where you found this page (CrowdWorks, ココナラ or YT Jobs). Remote and async; text chat only.</p>
+</footer>
+</body>
+</html>
